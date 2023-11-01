@@ -4,6 +4,7 @@
 > **In attendance:** Kim and Siri
 
 ### Agenda: 
+* Continue working on wireframes
 ### What we did:
 
 ## Meeting 2
