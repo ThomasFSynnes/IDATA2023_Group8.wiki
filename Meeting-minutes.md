@@ -1,6 +1,6 @@
 ## Meeting 1
 
-> Date: 01.11.2023
+> Date: 01.11.2023.> g
 > Time: 12:00
 > In attendance: Kim and Siri
 > Agenda: 
