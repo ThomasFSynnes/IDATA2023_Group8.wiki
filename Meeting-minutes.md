@@ -1,6 +1,6 @@
 ## Meeting 1
 
-#### Date
+> Date:
 
 ## Meeting 2
 
