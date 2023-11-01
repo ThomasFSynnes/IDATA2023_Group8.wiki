@@ -5,8 +5,21 @@
 
 ### Agenda: 
 * Continue working on wireframes
-### What we did:
+* Plan the project
+* Start coding
+
+### What we did: Since only half the group met, we decided to wait with coding. We continued working on the wireframes. Kim and Thomas is going to meet tomorrow.
 
 ## Meeting 2
+
+> **Date:** 02.11.2023
+> **Time:** 
+> **In attendance:** 
+
+### Agenda: 
+* 
+* 
+
+### What we did: 
 
 
