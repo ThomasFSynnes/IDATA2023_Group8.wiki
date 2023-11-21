@@ -1,6 +1,6 @@
 # Wireframe 
 The original wireframe was created by Siri and later edited by Kim and Thomas.
-It shows an initial idea of the app
+It shows the initial idea of the app. 
 
 ## Main Page
 ![Landing page](https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/61139752/9de765c6-0910-432f-987b-9fb38e13dcc2)
