@@ -1,5 +1,5 @@
 # Wireframe 
-The original wireframe was created by Siri and later edited by Kim and Thomas.
+The original wireframe was created by Siri in figma and later edited by Kim and Thomas.
 It shows the initial idea of the app. 
 
 ## Main Page
@@ -17,5 +17,5 @@ It shows the initial idea of the app.
 ## Side Drawer
 ![Menu](https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/61139752/a41f5ff1-dc20-4aad-aef4-eeb49ead48b4)
 
-
+## Figma link
 [Figma Wireframe](https://www.figma.com/file/5dlZYAYnNcOjKUDdVkCA0G/Mobile-applikasjoner?type=design&node-id=0-1&mode=design&t=TzxH5mHtDe6WK5e3-0)
