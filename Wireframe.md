@@ -1,0 +1,1 @@
+[Figma Wireframe](https://www.figma.com/file/5dlZYAYnNcOjKUDdVkCA0G/Mobile-applikasjoner?type=design&node-id=0-1&mode=design&t=TzxH5mHtDe6WK5e3-0)
