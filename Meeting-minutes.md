@@ -25,16 +25,10 @@ prioritised working on that. We agreed to meet next Wednesday (11.01) to further
 
 
 ## Meeting 5
-> **Date:** 01.11.2023
+> **Date:** 11.01.2023
 > **Time:** 12:00
 > **In attendance:** Kim and Siri
 
-### Agenda: 
-* Continue working on wireframes
-* Plan the project
-* Start coding
-
-### What we did: 
 Since only half the group met, we decided to wait with coding. We continued working on the wireframes. Kim and Thomas is going to meet tomorrow.
 
 ## Meeting 6
