@@ -1,5 +1,5 @@
 # Idea overview
-This list was originally on a google docs and we marked different ideas with color based on how important we think they was for the project. The list is just the different ideas we brainstormed.
+A list is a list of the different ideas we brainstormed at the begging of the project.
 
 ## High priority
 * Search by Title or Tags
