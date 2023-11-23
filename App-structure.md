@@ -33,10 +33,10 @@ Contains a list of categories, and categories as enum.
 
 ## model
 Data models of product, manufacture, manuals and category.
-**category.dart** 
-**manual.dart**
-**manufacture.dart**
-**product.dart**
+* **category.dart** 
+* **manual.dart**
+* **manufacture.dart**
+* **product.dart**
 
 * ## providers
 Data provider class.
