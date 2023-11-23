@@ -61,6 +61,12 @@ Till next time we need to have Database implemented and go over some UX elements
 > **Date:** 11.21.2023
 > **In attendance:** Thomas, Kim
 
-A quick meeting to make sure the database works as intended on both computers. We also looked at accessibility and went over what needs to be updated to better support this. We also fixed a few smaller UI elements that was not displaying as intended.  
+A quick meeting to make sure the database works as intended. We also looked at accessibility and went over what needs to be updated to better support this. We also fixed a few smaller UI elements that was not displaying as intended.  
 
 
+## Meeting 10
+> **Date:** 11.23.2023
+> **In attendance:** Thomas, Kim, Valerija, Rituka
+
+We went over the progression of the app with the teacher, and talked about what need to be in focus for the final stretch of the project.
+the last main feature that is missing is a search function. Aside from that the app need some more UX fixes. Valerija have limited time she can spend on the project, as she have 2 other project heavy subjects, but will implement a few UX related features like dark mode theme and the list-view as displayed in the wire-frame.
