@@ -1,5 +1,5 @@
 # Idea overview
-A list is a list of the different ideas we brainstormed at the begging of the project.
+A list is a list of different ideas we brainstormed at the beginning of the project. Some have changed over time but this was our starting point.
 
 ## High priority
 * Search by Title or Tags
