@@ -17,5 +17,8 @@ It shows the initial idea of the app.
 ## Side Drawer
 ![Menu](https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/61139752/a41f5ff1-dc20-4aad-aef4-eeb49ead48b4)
 
-## Figma link
-[Figma Wireframe](https://www.figma.com/file/5dlZYAYnNcOjKUDdVkCA0G/Mobile-applikasjoner?type=design&node-id=0-1&mode=design&t=TzxH5mHtDe6WK5e3-0)
+## Full Wireframe
+
+![image](https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/0500804a-f6de-4fcb-88fd-6795c9affdee)
+
+## [Link to Wireframe on Figma](https://www.figma.com/file/5dlZYAYnNcOjKUDdVkCA0G/Mobile-applikasjoner?type=design&node-id=0-1&mode=design&t=TzxH5mHtDe6WK5e3-0)
