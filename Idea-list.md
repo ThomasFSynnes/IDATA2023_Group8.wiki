@@ -49,3 +49,5 @@ A list of different ideas for future implementations we didn't have time to impl
 * Database get page of products (10 at a time) to reduce queries instead of querying all at the same time.
 * Support for more languages 
 * Improved accessibility for screen readers, colorblindness and such
+* Improve live updates of favorites and products 
+* Improve file names for PDF/Images, it's currently using DateTime.now() so in super rare cases where users upload on the exact same moment there might be issues and makes it hard to see which file belongs to what in the file database.
