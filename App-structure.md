@@ -12,9 +12,6 @@ Here is all the assets that are stored locally that the app uses.
 * ### manufacture
 > Logo of the different manufactures
 
-* ### products
-> Images used for placeholder data, later the app uses images from firebase cloud storage.
-
 * ### translations
 > Translation files used for localization.
 
@@ -41,7 +38,7 @@ contains Lists of data and enum for category and maufactures.
 **userFavorites.dart** 
 > Contains a list of Favorites.
 
-**userFavorites.dart** 
+**products.dart** 
 > Contains a list of Products.
 
 ## model
@@ -56,13 +53,6 @@ Data models of product, manufacture, manuals and category.
 > **image**: image displayed to represent the category.
 >
 > **type**: the enum corresponding to the category.
-
-**manual.dart**
-> **id**: id of a manual
-> 
-> **title**: name of a manual
-> 
-> **id**: of user who uploaded the manual
 
 **manufacture.dart**
 > Data class that represents a manufacture  or a brand. 
@@ -100,29 +90,108 @@ Data models of product, manufacture, manuals and category.
 
 * ## screens
 contains the larger front-end screen, manages wholes screens and screen structure and  screens built by widgets.
+
 ### Main Screen
 > This is the main screen of the app
 > Here the user can see a short list of product, manufacture and categories, in the form of horizontal lists. The user can tap on a product to go to that product's page, or a category/manufacture page that displays a list of said category/manufacture.
 > The user also have access to the side drawer where they can login/sign up, change language, change theme.
-> If the user is sign in they can also access their favorites from this menu. 
+> If the user is sign in they can also access their favorites from this menu.
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/54ca4a72-1803-43a6-ba1a-10968d020b1d" width="200" height="345">
 
 ### Products screen
-> This is a flexible screen that displays a list of product in a grid or as a list. 
-> This list can be a list of products as all categories, of a filtered list such as favorites, by category or by manufacture. The user can also search for a product by title here.
+> This is a flexible screen that displays a list of display cards in a grid or as a list. 
+> This list can be a list of products as all categories, of a filtered list such as favourites, by category or by manufacture. The user can also search for a product by title here by pressing search in the top right (only if list is of type products).
+> if list it empty it displays a message
+
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/6f99572e-c3b2-4f7b-847d-1e892b572bce" width="200" height="345">
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/e0e9acab-58c4-472d-8dd1-13cf8b7f922c" width="200" height="345">
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/0fd4122d-1b66-49c1-8d19-e5c6238369f5" width="200" height="345">
+
+
 
 ### Product Screen
-> this is a screen that displays a product. The user can see some meta data about the product, and open the .pdf for the product, or down load the product to their device.
+> this is a screen that displays a product. The user can see some meta data about the product, and open the .pdf for the product, or download the product to their device. They can also press the star in the top right corner to add or remove product from favourites if they are logged in.
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/0ff0787f-e63c-46e0-b336-21f1c542928f" width="200" height="345">
+
+
 
 ### Side Drawer Screen
 > Here there are some buttons that takes the user to different pages such as the Login/signup and change language. 
-> If the user is signed in, the user can also see add manual, favorites and user page. The login/ sign up button also changes to logout.  
+> If the user is signed in, the user can also see add manual, favorites and user page. The login/ sign up button also changes to logout. 
+> If logged out the user gets a text saying to login/sign up to gain access to these features.
+
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/cf7e0c5a-2b4b-419d-bc8a-ad24542a8919" width="200" height="345">
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/f492c48d-df10-4dc0-b9ab-19e6e13e1a61" width="200" height="345">
+
+
+
 
 * ## Settings 
 > Folder containing screens used mostly for user login, email/password change and language setting.
 
+### Log in / Sign up screen
+> Log in / Sign up screen, defaults to log in but can be changed to sign up by pressing the "Create account button" or change back to sign in by pressing "I already have an account button". Asks user to fill in their account email and password
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/58c1bb0e-1ff0-4b27-b0e3-979efd5d13ea" width="200" height="345"> 
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/631d5256-9b82-4baf-b61d-103e429898ac" width="200" height="345"> 
+
+
+
+
+
+### User page screen
+> Here there are some buttons that takes the user to different pages such as change password and change email.
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/c80f9854-05eb-4b8c-8924-21ef1999e106" width="200" height="345">
+
+
+### Change password screen
+> Here We have a few different fields for Old Password, New Password and Confirm New Password.
+> User has to enter all three to change password, it validates to make sure the old one is correct and that New Password and Confirm Password are equal before changing
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/1f1ec372-bfb8-48cb-a18c-8a4e58505bea" width="200" height="345"> 
+
+### Change Email screen
+> Here We have a few different fields for New email and password
+> User has to enter all to change email, it validates to make sure the email is valid and uses password to reauthenticate before changing
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/4f32a808-8665-472b-ab5d-075df55ecd77" width="200" height="345"> 
+
+### New Manual Screen
+> Screen with a form for adding a new product with manual to the database.
+> You have to enter product title, category and manufacturer as well as add picture and PDF.
+> Release year and model number is optional.
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/f926f484-0584-473b-8d36-addf82411575" width="200" height="345"> 
+
+
+
+### Localization Screen
+> Screen with a few buttons to change the language of the app
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/6c850e22-5b17-4a55-957a-7e3453cba5df" width="200" height="345"> 
+
 * ## utils
 Here are helper classes to manage data and communicate with cloud services.
+
+### Database Manager
+> Manages everything to do with the database. Get list of products. Add products. Remove products. Convert query to list. Etc.
 
 * ## widgets
 Smaller components used by the different screens that are either used multiple times such as card view or menu button.
 or widgets that have a more complex logic to them such as the favorites button, product search delegate or PDFWidget. 
+
+### Display card Widget
+> Widget that displays Product, manufacture or category as a card with an image and title. If loads image from internet it has a loading bar. Has different functionality depending on what type of item it is showing.
+
+### Favourites button widget
+> Widget for favourites button that lets you add or remove product from favourites.
+
+### Grid list Widget
+> Widget for showing display cards in a grid list view with width of 2.
+
+### Horizontal list widget
+> Widget for showing display cards in a horizontally scrollable list view.
+
+### Menu button widget
+> Widget for a reusable menu button with styling. Lets you add title, icon, color and navigate to routing as needed.
+
+### PDF widget
+> Widget for opening PDFs in-app.
+
+### Vertical list widget
+> Widget used for showin display cards in a vertical list.
