@@ -118,7 +118,12 @@ Contains the larger front-end screen, manages wholes screens and screen structur
 
 ### Product Screen
 > this is a screen that displays a product. The user can see some meta data about the product, and open the .pdf for the product, or download the product to their device. They can also press the star in the top right corner to add or remove product from favourites if they are logged in.
-<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/0ff0787f-e63c-46e0-b336-21f1c542928f" width="200" height="345">
+>Or press the edit button to edit the product.
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/86154646-c8c1-45e0-b6d5-71ee496443c2" width="200" height="345">
+
+### Edit_manual Screen
+> Lets user edit or delete an existing product 
+<img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/376494ad-e167-4816-9109-47588a9ff533" width="200" height="345">
 
 
 
@@ -140,8 +145,6 @@ Folder containing screens used mostly for user login, email/password change and 
 > Log in / Sign up screen, defaults to log in but can be changed to sign up by pressing the "Create account button" or change back to sign in by pressing "I already have an account button". Asks user to fill in their account email and password
 <img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/58c1bb0e-1ff0-4b27-b0e3-979efd5d13ea" width="200" height="345"> 
 <img src="https://github.com/ThomasFSynnes/IDATA2023_Group8/assets/71408597/631d5256-9b82-4baf-b61d-103e429898ac" width="200" height="345"> 
-
-
 
 
 
@@ -202,3 +205,7 @@ or widgets that have a more complex logic to them such as the favorites button, 
 
 ### Vertical list widget
 > Widget used for showin display cards in a vertical list.
+
+### Product search deligate 
+> Search widget that lets the user search for products in a list of products my title, and displays the result in a grid view. 
+
