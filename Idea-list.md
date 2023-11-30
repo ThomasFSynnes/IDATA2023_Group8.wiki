@@ -48,3 +48,4 @@ A list of different ideas for future implementations we didn't have time to impl
 * Can add A product without a user manual and get a notification when someone adds it to the database. 
 * Database get page of products (10 at a time) to reduce queries instead of querying all at the same time.
 * Support for more languages 
+* Improved accessibility for screen readers, colorblindness and such
