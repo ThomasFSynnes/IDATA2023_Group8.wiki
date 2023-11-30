@@ -64,3 +64,9 @@ A quick meeting to make sure the database works as intended. We also looked at a
 
 We went over the progression of the app with the teacher, and talked about what need to be in focus for the final stretch of the project.
 the last main feature that is missing is a search function. Aside from that the app need some more UX fixes. Valerija have limited time she can spend on the project, as she have 2 other project heavy subjects, but will implement a few UX related features like dark mode theme and the list-view as displayed in the wire-frame.
+
+## Meeting 11
+> **Date:** 11.30.2023
+> **In attendance:** Thomas, Kim
+
+A quick meeting to finalize the project and documentation before the deadline. We focused on finishing the documentation for the project.
