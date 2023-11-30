@@ -1,5 +1,7 @@
-# Idea overview
-A list is a list of different ideas we brainstormed at the beginning of the project. Some have changed over time but this was our starting point.
+# Idea overview for the start of the project
+A list is a list of different ideas we brainstormed at the beginning of the project. 
+
+Some have changed over time but this was our starting point.
 
 ## High priority
 * Search by Title or Tags
@@ -29,3 +31,20 @@ A list is a list of different ideas we brainstormed at the beginning of the proj
 * Database get page nr. (10 at a time)
 * Img upload size limit
 * Img file type check 
+
+
+# Ideas for future implementations at the end of the project
+A list of different ideas for future implementations we didn't have time to implement before the deadline.
+
+* Different user types: User, Manufacturer and App Admin
+* App Admin management of manuals.
+* Search by Title or Tags
+* Sort search by date or name
+* Multiple manuals per product
+* Let user make categories and manufacturers themself if they are missing
+* Contact us page
+* Manufacturers can manage manuals under their brand
+* Can flag products for copyright
+* Can add A product without a user manual and get a notification when someone adds it to the database. 
+* Database get page of products (10 at a time) to reduce queries instead of querying all at the same time.
+* Support for more languages 
