@@ -96,17 +96,33 @@ Data models of product, manufacture, manuals and category.
 ***
 
 * ## providers
-> Data provider class.
+> Data provider classes for products list and favorites list to make the app more responsive and reflect the changes a user makes to those lists in the app.
 
 * ## screens
 contains the larger front-end screen, manages wholes screens and screen structure and  screens built by widgets.
+### Main Screen
+> This is the main screen of the app
+> Here the user can see a short list of product, manufacture and categories, in the form of horizontal lists. The user can tap on a product to go to that product's page, or a category/manufacture page that displays a list of said category/manufacture.
+> The user also have access to the side drawer where they can login/sign up, change language, change theme.
+> If the user is sign in they can also access their favorites from this menu. 
 
-**Settings** 
+### Products screen
+> This is a flexible screen that displays a list of product in a grid or as a list. 
+> This list can be a list of products as all categories, of a filtered list such as favorites, by category or by manufacture. The user can also search for a product by title here.
+
+### Product Screen
+> this is a screen that displays a product. The user can see some meta data about the product, and open the .pdf for the product, or down load the product to their device.
+
+### Side Drawer Screen
+> Here there are some buttons that takes the user to different pages such as the Login/signup and change language. 
+> If the user is signed in, the user can also see add manual, favorites and user page. The login/ sign up button also changes to logout.  
+
+* ## Settings 
 > Folder containing screens used mostly for user login, email/password change and language setting.
 
 * ## utils
-Helper classes to manage data and communicate with cloud services.
+Here are helper classes to manage data and communicate with cloud services.
 
 * ## widgets
-Smaller components a screen uses. 
-
+Smaller components used by the different screens that are either used multiple times such as card view or menu button.
+or widgets that have a more complex logic to them such as the favorites button, product search delegate or PDFWidget. 
